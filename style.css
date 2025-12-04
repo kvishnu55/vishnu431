@@ -1,0 +1,15 @@
+table, th, td {
+  border: 2px solid black;     /* Apply border to table and cells */
+  border-collapse: collapse;   /* Merge double borders into one */
+}
+th, td{
+    padding:2px;
+    text-align: center;
+}
+table {
+  width: 60%;
+  margin: 20px auto;           /* Center table on page */
+}
+.vis{
+    overflow-x: auto;
+}
